@@ -68,6 +68,18 @@ From the next time, you can just run:
 `python3 main.py`  
 It will tweet eventually changes on the dataset.
 
+## Parameters
+By passing one or more parameters, you can disable a single module source.
+Actual parameters allowed are:
+- `-no-instagram`: disables Instagram source
+- `-no-youtube`: disables YouTube source
+- `-no-spotify`: disables Spotify source
+- `-no-birthday`: disables birthdays events source
+- `-no-twitter`: disables Twitter source (used for reposting)
+
+Remember that `-no-twitter` is different from `-no-tweet`:  
+`-no-tweet` actually prevents the bot from tweeting any update from the enabled sources. The output will still be visible on the console. This is really useful for **testing**.
+
 ## Schedule the bot
 If you want the bot to run 24/7, you should set the script to run (for example) every 5 minutes to check for updates.
 Look at [How to schedule tasks on Linux using crontab](https://www.howtogeek.com/101288/how-to-schedule-tasks-on-linux-an-introduction-to-crontab-files/) to get an idea on how to do it.
